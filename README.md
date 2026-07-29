@@ -178,6 +178,4 @@ Mall-Customer-Segmentation/
 
 **Department:** B.Tech – Computer Science and Business Systems (CS&BS)
 
-**Contact Number:** [Add contact number here]
-
-**Email:** [Add email address here]
+**Email:** dreamerss2006@gmail.com
